@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YevroIjara — Zamonaviy Kvartiralar Ijarasi</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="loader-spinner"></div>
+        <p>YevroIjara yuklanmoqda...</p>
+    </div>
+
+    <!-- Header / Navbar -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <span class="logo-icon"><i class="fa-solid fa-building-user"></i></span>
+                Yevro<span>Ijara</span>
+            </a>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="#hero" class="active">Bosh sahifa</a>
+                <a href="#apartments">Kvartiralar</a>
+                <a href="#calculator">Narx kalkulyatori</a>
+                <a href="#application">Ariza qoldirish</a>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="#application" class="btn btn-primary btn-sm pulse-anim">
+                    <i class="fa-solid fa-paper-plane"></i> Band qilish
+                </a>
+                <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menyu">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+        </div>
+        <div class="container hero-container">
+            <div class="hero-content" data-aos="fade-right" data-aos-duration="900">
+                <span class="badge-pill"><i class="fa-solid fa-sparkles"></i> 100% Tabiiy Yevro Remont</span>
+                <h1>Orzuingizdagi <span class="gradient-text">Yevro Remontli</span> Kvartirani Toping</h1>
+                <p>Har bir xonasi aniq ko‘rinadigan, shinam va barcha qulayliklarga ega 2 hamda 3 xonali kvartiralar to‘g‘ridan-to‘g‘ri egalaridan.</p>
+
+                <!-- Search & Filter Box -->
+                <div class="search-box" data-aos="fade-up" data-aos-delay="200">
+                    <div class="search-field">
+                        <label for="searchAddress"><i class="fa-solid fa-location-dot"></i> Manzil yoki tuman</label>
+                        <input type="text" id="searchAddress" placeholder="Masalan: Chilonzor, Yunusobod, Mirobod...">
+                    </div>
+                    <div class="search-field">
+                        <label for="filterRooms"><i class="fa-solid fa-door-open"></i> Xonalar soni</label>
+                        <select id="filterRooms">
+                            <option value="all">Barcha xonalar (2 va 3)</option>
+                            <option value="2">2 xonali kvartiralar</option>
+                            <option value="3">3 xonali kvartiralar</option>
+                        </select>
+                    </div>
+                    <div class="search-field">
+                        <label for="sortPrice"><i class="fa-solid fa-tag"></i> Narx bo‘yicha</label>
+                        <select id="sortPrice">
+                            <option value="default">Saralash (Standart)</option>
+                            <option value="asc">Arzondan qimmatga</option>
+                            <option value="desc">Qimmatdan arzonga</option>
+                        </select>
+                    </div>
+                    <button type="button" id="searchBtn" class="btn btn-primary search-submit">
+                        <i class="fa-solid fa-magnifying-glass"></i> Qidirish
+                    </button>
+                </div>
+
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <h3 class="counter" data-target="45">0</h3>
+                        <span>Tayyor kvartiralar</span>
+                    </div>
+                    <div class="stat-item">
+                        <h3 class="counter" data-target="100">0</h3>
+                        <span>% Yevro remont</span>
+                    </div>
+                    <div class="stat-item">
+                        <h3 class="counter" data-target="24">0</h3>
+                        <span>Soat qo‘llab-quvvatlash</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-visual" data-aos="zoom-in" data-aos-duration="1000">
+                <div class="floating-card">
+                    <img src="images/3-xonali-yevro.jpg" alt="3 xonali yevro remont kvartira plani">
+                    <div class="floating-badge top-left">
+                        <i class="fa-solid fa-eye"></i> Barcha xonalar bitta rasmda
+                    </div>
+                    <div class="floating-badge bottom-right">
+                        <i class="fa-solid fa-check-circle"></i> Yevro Remont • Tayyor
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Apartments Listing Section -->
+    <section class="apartments-section" id="apartments">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="sub-title">Bizning takliflar</span>
+                <h2>Ijaraga Beriladigan Kvartiralar</h2>
+                <p>Xonalar soniga qarab narxlar avtomatik shakllanadi. Har bir rasmda xonadonning to‘liq ichki tuzilishi ko‘rsatilgan.</p>
+
+                <!-- Quick Filter Tabs -->
+                <div class="filter-tabs">
+                    <button class="tab-btn active" data-room="all">Barchasi</button>
+                    <button class="tab-btn" data-room="2">2 Xonali ($450 - $520)</button>
+                    <button class="tab-btn" data-room="3">3 Xonali ($650 - $780)</button>
+                </div>
+            </div>
+
+            <!-- Results Count & Reset -->
+            <div class="results-bar" data-aos="fade-up">
+                <span id="resultsCount">Barcha kvartiralar ko‘rsatilmoqda</span>
+                <button id="resetFiltersBtn" class="btn-link" style="display: none;">
+                    <i class="fa-solid fa-rotate-left"></i> Filtrni tozalash
+                </button>
+            </div>
+
+            <!-- Apartments Grid -->
+            <div class="apartments-grid" id="apartmentsGrid">
+                <!-- Cards will be dynamically rendered via jQuery/JS -->
+            </div>
+
+            <!-- No Results State -->
+            <div class="no-results" id="noResults" style="display: none;">
+                <i class="fa-solid fa-house-circle-xmark"></i>
+                <h3>Afsuski, so‘rovingiz bo‘yicha kvartira topilmadi</h3>
+                <p>Boshqa manzil nomini kiriting yoki xonalar filtrini o‘zgartirib ko‘ring.</p>
+                <button class="btn btn-primary" id="clearSearchEmptyBtn">Barcha kvartiralarni ko‘rish</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dynamic Price Calculator Section -->
+    <section class="calculator-section" id="calculator">
+        <div class="container">
+            <div class="calc-wrapper" data-aos="fade-up">
+                <div class="calc-info">
+                    <span class="sub-title">Shaffof narxlar</span>
+                    <h2>Ijara Narxi Kalkulyatori</h2>
+                    <p>Xonalar soni va ijara muddatini tanlang — oylik va umumiy to‘lov miqdorini darhol hisoblang.</p>
+                    <ul class="calc-features">
+                        <li><i class="fa-solid fa-check"></i> 2 xonali bazaviy narx: <strong>$450 / oy</strong></li>
+                        <li><i class="fa-solid fa-check"></i> 3 xonali bazaviy narx: <strong>$650 / oy</strong></li>
+                        <li><i class="fa-solid fa-check"></i> 6+ oyga ijaraga olinsa <strong>10% chegirma</strong></li>
+                    </ul>
+                </div>
+
+                <div class="calc-card">
+                    <div class="form-group">
+                        <label>Xonalar sonini tanlang:</label>
+                        <div class="room-selector">
+                            <button type="button" class="room-option active" data-rooms="2" data-price="450">
+                                <i class="fa-solid fa-bed"></i> 2 Xonali
+                            </button>
+                            <button type="button" class="room-option" data-rooms="3" data-price="650">
+                                <i class="fa-solid fa-house-chimney"></i> 3 Xonali
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="rentalMonths">Ijara muddati: <strong id="monthsDisplay">3 oy</strong></label>
+                        <input type="range" id="rentalMonths" min="1" max="12" value="3" class="range-slider">
+                        <div class="range-labels">
+                            <span>1 oy</span>
+                            <span>6 oy (-10%)</span>
+                            <span>12 oy (-10%)</span>
+                        </div>
+                    </div>
+
+                    <div class="calc-result-box">
+                        <div class="result-row">
+                            <span>Oylik to‘lov:</span>
+                            <strong id="monthlyPriceResult">$450</strong>
+                        </div>
+                        <div class="result-row total">
+                            <span>Jami hisob (<span id="totalMonthsText">3</span> oy):</span>
+                            <strong id="totalPriceResult">$1,350</strong>
+                        </div>
+                    </div>
+
+                    <button type="button" id="applyFromCalcBtn" class="btn btn-primary btn-block">
+                        Ushbu shartlar bilan ariza qoldirish
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Application / Booking Form Section -->
+    <section class="application-section" id="application">
+        <div class="container">
+            <div class="app-grid">
+                <div class="app-text" data-aos="fade-right">
+                    <span class="sub-title">Tezkor bog‘lanish</span>
+                    <h2>Ijaraga Olish Uchun Ariza Qoldiring</h2>
+                    <p>O‘zingizga ma’qul kelgan kvartirani tanlang va ma’lumotlaringizni qoldiring. Operatorimiz 15 daqiqa ichida siz bilan bog‘lanib, uyni ko‘rish vaqtini belgilaydi.</p>
+
+                    <div class="contact-cards">
+                        <div class="c-card">
+                            <i class="fa-solid fa-phone-volume"></i>
+                            <div>
+                                <h4>Telefon raqam</h4>
+                                <p>+998 (90) 123-45-67</p>
+                            </div>
+                        </div>
+                        <div class="c-card">
+                            <i class="fa-solid fa-map-location-dot"></i>
+                            <div>
+                                <h4>Ofis manzili</h4>
+                                <p>Toshkent sh., Amir Temur shoh ko‘chasi, 15-uy</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="app-form-card" data-aos="fade-left">
+                    <form id="rentalApplicationForm">
+                        <h3><i class="fa-solid fa-file-signature"></i> Ijara Arizasi</h3>
+
+                        <div class="form-group">
+                            <label for="applicantName">Ism va familiyangiz *</label>
+                            <input type="text" id="applicantName" required placeholder="Ismingizni kiriting">
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="applicantPhone">Telefon raqamingiz *</label>
+                                <input type="tel" id="applicantPhone" required placeholder="+998 90 000 00 00">
+                            </div>
+                            <div class="form-group">
+                                <label for="moveInDate">Ko‘chib o‘tish sanasi *</label>
+                                <input type="date" id="moveInDate" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="selectedApartment">Tanlangan kvartira *</label>
+                            <select id="selectedApartment" required>
+                                <option value="">-- Kvartirani tanlang --</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="applicantNote">Qo‘shimcha izoh (ixtiyoriy)</label>
+                            <textarea id="applicantNote" rows="3" placeholder="Oila a’zolari soni, muddat yoki boshqa savollaringiz..."></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-block">
+                            <i class="fa-solid fa-paper-plane"></i> Arizani Yuborish
+                        </button>
+                    </form>
+
+                    <!-- Success Message Box -->
+                    <div class="form-success" id="formSuccessMessage" style="display: none;">
+                        <div class="success-icon"><i class="fa-solid fa-circle-check"></i></div>
+                        <h3>Arizangiz muvaffaqiyatli qabul qilindi!</h3>
+                        <p id="successDetails"></p>
+                        <button type="button" id="newApplicationBtn" class="btn btn-outline">Yana ariza qoldirish</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Apartment Detail Modal -->
+    <div class="modal-overlay" id="apartmentModal">
+        <div class="modal-box">
+            <button class="modal-close" id="closeModalBtn" aria-label="Yopish">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <div class="modal-content" id="modalContent">
+                <!-- Filled dynamically via JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <a href="#" class="logo">
+                    <span class="logo-icon"><i class="fa-solid fa-building-user"></i></span>
+                    Yevro<span>Ijara</span>
+                </a>
+                <p>Zamonaviy yevro remontli kvartiralarni tez, ishonchli va vositachilarsiz ijaraga olish platformasi.</p>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 YevroIjara. Barcha huquqlar himoyalangan.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- jQuery & AOS Scripts -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
